@@ -185,7 +185,7 @@ A more direct method is **blocking**, where you allocate the same number of indi
 
 <figure>
 <p align="center"><img src="https://github.com/BioinfSina/GuidesAndDocs/blob/main/Pictures/blocking.svg" alt="Comparison of a mouse experiment with and without blocking for sex differences."></p>
-<figcaption><p align="center"><i>Comparison of male and female mice distributed to treatment and control groups with and without blocking for a batch effect caused by the sex of the mice.</i></p></figcaption></figure>
+<figcaption><p align="center"><i>Comparison of male (light blue) and female (light pink) mice distributed to treatment (red) and control (yellow) groups with and without blocking for a batch effect caused by the sex of the mice.</i></p></figcaption></figure>
 
 
 Blocking and randomisation control for confounding variables, restriction avoids them and collecting abundant [metadata](#metadata) helps deal with them during analysis - especially for factors that were unknown during experiment design.
