@@ -1,4 +1,4 @@
-# Guide to Analysis and Interpretation of Gene Lists
+# Guide to Further Analysis and Interpretation of Gene Lists
 
 <p align="center">
   <i>Dr. Sina Beier</i>
@@ -48,7 +48,7 @@ Reminder how to add a figure:
 Why are gene lists so important and such common outputs in bioinformatics? Gene lists serve as a bridge between raw data and biological interpretation. They help researchers focus on specific genes that may play critical roles in the biological processes under study. However, gene lists can also be prone to misinterpretation if not analyzed carefully, leading to false conclusions or cherry-picking of results.
 Taken out of context, gene lists can be misleading. Therefore, it is essential to approach their analysis systematically and critically.
 
-This guide aims to provide a comprehensive overview of the steps involved in analyzing gene lists, highlighting best practices and common pitfalls to avoid. It should give you a solid foundation for conducting your own analyses and interpreting results in a biologically meaningful way when faced with gene lists in your research. We will cover various aspects, from initial quality checks (#quality) to advanced analyses such as functional enrichment (#enrichment) and network-based approaches (#network). We will lead you through the process of annotating your gene list (#annotation), prioritizing genes (#ranking), integrating with other omics data (#omics), visualizing results (#visualisation), and reporting the results while also ensuring reproducibility in your analyses (#reporting).
+This guide aims to provide a comprehensive overview of the steps involved in analyzing gene lists, highlighting best practices and common pitfalls to avoid. It should give you a solid foundation for conducting your own analyses and interpreting results in a biologically meaningful way when faced with gene lists in your research. We will cover various aspects, from [initial quality checks](#quality) to advanced analyses such as [functional enrichment](#enrichment) and [network-based approaches](#network). We will lead you through the process of [annotating your gene list](#annotation), prioritizing genes (#ranking), integrating with other [omics data](#omics), [visualizing results](#visualisation), and [reporting](#reporting) the results while also ensuring reproducibility in your analyses.
 
 ## 2. Initial Quality Checks
 <a id="quality"></a>
