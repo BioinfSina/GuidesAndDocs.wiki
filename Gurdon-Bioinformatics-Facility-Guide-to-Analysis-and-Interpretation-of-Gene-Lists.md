@@ -6,29 +6,29 @@
 
 ## Table of contents
 ### Before you begin
-1. [Introduction] (#intro)
-2. [Initial Quality Checks] (#quality)
+1. [Introduction](#intro)
+2. [Initial Quality Checks](#quality)
 
 ### Annotations and Structuring
-3. [Annotation and Metadata Integration] (#annotation)
-4. [Prioritisation and Ranking] (#ranking)
+3. [Annotation and Metadata Integration](#annotation)
+4. [Prioritisation and Ranking](#ranking)
 
 ### Further Analyses
-5. [Functional Enrichment Analysis] (#enrichment)
-6. [Network-Based Approaches] (#network)
-7. [Disease Gene Prioritisation] (#disease)
+5. [Functional Enrichment Analysis](#enrichment)
+6. [Network-Based Approaches](#network)
+7. [Disease Gene Prioritisation](#disease)
 
 ### Integration
-8. [Integration with Other Omics] (#omics)
+8. [Integration with Other Omics](#omics)
 
 ### Visualization and Reporting
-9. [Visualization] (#visualisation)
-10. [Reporting and Reproducibility] (#reporting)
+9. [Visualization](#visualisation)
+10. [Reporting and Reproducibility](#reporting)
 
 ### Final Considerations
-11. [Common Mistakes and Best Practices]  (#caveat)
-12. [Final Remarks] (#final)
-13. [References] (#ref)
+11. [Common Mistakes and Best Practices] (#caveat)
+12. [Final Remarks](#final)
+13. [References](#ref)
 
 
 ## 1. Introduction
