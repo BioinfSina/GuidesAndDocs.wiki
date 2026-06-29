@@ -26,7 +26,7 @@
 10. [Reporting and Reproducibility](#reporting)
 
 ### Final Considerations
-11. [Common Mistakes and Best Practices] (#caveat)
+11. [Common Mistakes and Best Practices](#caveat)
 12. [Final Remarks](#final)
 13. [References](#ref)
 
