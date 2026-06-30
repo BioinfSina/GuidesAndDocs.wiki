@@ -318,7 +318,7 @@ When sharing code and data, consider hosting them on platforms like GitHub [[57]
 
 When analyzing gene lists, it is essential to be aware of common mistakes and best practices to ensure the validity and reliability of your results. 
 
-Common mistakes include cherry-picking genes based on expected results, ignoring the importance of choosing the best the background set in enrichment analyses, overinterpreting single GO terms or pathways without considering the broader biological context, and failing to document methods and parameters used in the analysis.
+Common mistakes include cherry-picking genes based on expected results, ignoring the importance of choosing the best background set in enrichment analyses, overinterpreting single GO terms or pathways without considering the broader biological context, and failing to document methods and parameters used in the analysis.
 
 Best practices include interpreting broader patterns and themes rather than focusing on isolated genes, validating findings experimentally or with independent datasets, applying multiple testing correction, and documenting all methods, versions, and parameters for reproducibility.
 
